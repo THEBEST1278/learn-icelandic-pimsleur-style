@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 878 recorded so far.
+For a man: these are the forms a man says. 0 of 893 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1068,3 +1068,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `23d50b7867` | hafa | HAH-vah | name of f (letter) |  |
 | `91d1dd8615` | rok | rok | name of r (letter) |  |
 | `f4163963a5` | íslenska | EES-len-skah | name of ´ (letter) |  |
+
+## Short texts
+
+| File name | Icelandic | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `af97994814` | lokað í dag | LO-kahdh ee dahg | Signs in town: Closed today |  |
+| `6ebdba5468` | útgangur | OOT-gown-gür | Signs in town: Exit |  |
+| `f4abe4a1ef` | klósett | KLOH-seʰt | Signs in town: Toilet |  |
+| `5b6be9c481` | apótek | AH-poh-tek | Signs in town: Pharmacy |  |
+| `0663944a5b` | hæ! fyrirgefðu, ég er seinn. | high! FI-rir-gev-dhü, yeh er saytn. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `6762c3e892` | það er mikil rigning. | thahdh er MI-kil RIG-neeng. | A friend who's late: It's raining a lot. |  |
+| `cc6dff3a50` | ég er í strætó. | yeh er ee STRIGH-toh. | A friend who's late: I'm on the bus. |  |
+| `602ff01ee6` | ég kem á kaffihúsið eftir tíu mínútur. | yeh kyem ow KAH-fi-hoo-sidh EF-tir TEE-ü MEE-noo-tür. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `3d73585534` | ég er mjög svangur! sjáumst! | yeh er myög SVOWN-gür! SYOW-ümst! | A friend who's late: I'm very hungry! See you soon! |  |
+| `a6c42f779e` | einn daginn fór Anna á markaðinn. | aytn DIGH-yin fohr AH-nah ow MAHR-kah-dhin. | The lost wallet: One day Anna went to the market. |  |
+| `1e81033eea` | allt í einu sagði hún: "hvar er veskið mitt?" | ahlt ee AY-nü SAHG-dhi hoon: "kvahr er VES-kidh miʰt?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `8b73be933d` | hún hafði miklar áhyggjur. | hoon HAHV-dhi MIʰ-klahr OW-hi-gyür. | The lost wallet: She was very worried. |  |
+| `c80f9c0818` | maður sagði: "er þetta veskið þitt?" | MAH-dhür SAHG-dhi: "er THEʰ-tah VES-kidh thiʰt?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `cd187298fa` | "já! takk!" sagði Anna. | "yow! tahʰk!" SAHG-dhi AH-nah. | The lost wallet: “Yes! Thank you!” said Anna. |  |
+| `fc79e0c7fa` | að lokum var hún glöð. "Guði sé lof!" | ahdh LO-küm vahr hoon glödh. "GÜ-dhi syeh lov!" | The lost wallet: In the end she was happy. “Thank God!” |  |

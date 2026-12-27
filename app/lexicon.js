@@ -890,3 +890,22 @@ return {
   "þýðir": L("means", ["mean"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "útgangur": { en: "exit", match: ["exit"] },
+  "mikil": { en: "a lot of, heavy (rain)", match: ["lot"] },
+  "kaffihúsið": { en: "the café", match: ["the café"] },
+  "farðu": { en: "go!", match: ["go"] },
+  "markaðinn": { en: "the market", match: ["the market"] },
+  "vantar": { en: "need (okkur vantar: we need)", match: ["need"] },
+  "kaupa": { en: "to buy (ekki kaupa: don't buy)", match: ["buy"] },
+  "elskan": { en: "my dear, love", match: ["my dear"] },
+  "sért": { en: "(you) are (after segir að: says that)", match: [] },
+  "drekktu": { en: "drink!", match: ["drink"] },
+  "vinnuna": { en: "work, the job", match: ["work"] },
+  "sagði": { en: "(he, she) said", match: ["said"] },
+  "veskið": { en: "the wallet", match: ["wallet"] },
+  "hafði": { en: "(he, she) had", match: [] },
+  "miklar": { en: "a lot of, great", match: [] },
+});

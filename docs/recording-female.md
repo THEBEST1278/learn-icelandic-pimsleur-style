@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 878 recorded so far.
+For a woman: these are the forms a woman says. 0 of 910 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1068,3 +1068,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `23d50b7867` | hafa | HAH-vah | name of f (letter) |  |
 | `91d1dd8615` | rok | rok | name of r (letter) |  |
 | `f4163963a5` | íslenska | EES-len-skah | name of ´ (letter) |  |
+
+## Short texts
+
+| File name | Icelandic | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `af97994814` | lokað í dag | LO-kahdh ee dahg | Signs in town: Closed today |  |
+| `6ebdba5468` | útgangur | OOT-gown-gür | Signs in town: Exit |  |
+| `f4abe4a1ef` | klósett | KLOH-seʰt | Signs in town: Toilet |  |
+| `5b6be9c481` | apótek | AH-poh-tek | Signs in town: Pharmacy |  |
+| `08202fed22` | halló! ég heiti Katrín. | HAL-loh! yeh HAY-ti KAH-treen. | Katrín introduces herself: Hello! My name is Katrín. |  |
+| `f72c3c7c6b` | ég bý í Reykjavík. | yeh bee ee RAY-kyah-veek. | Katrín introduces herself: I live in Reykjavik. |  |
+| `9fd9198738` | ég er þrjátíu ára og ég er kennari. | yeh er THRYOW-tee-ü OW-rah o yeh er KYEH-nah-ri. | Katrín introduces herself: I'm thirty, and I'm a teacher. |  |
+| `de9685af1a` | ég er gift og ég á tvö börn. | yeh er gyift o yeh ow tvö börtn. | Katrín introduces herself: I'm married and I have two children. |  |
+| `60b222263d` | mér finnst tónlist skemmtileg. | myehr finst TOHN-list SKYEM-ti-leg. | Katrín introduces herself: I like music. |  |
+| `2c275f4db9` | farðu á markaðinn, takk. | FAHR-dhü ow MAHR-kah-dhin, tahʰk. | A shopping list: Please go to the market. |  |
+| `7184dcc48e` | okkur vantar brauð, mjólk og egg. | Oʰ-kür VAHN-tahr bröydh, myohlk o eg. | A shopping list: We need bread, milk and eggs. |  |
+| `6a09924603` | og eitt kíló af tómötum. | o ayʰt KYEE-loh ahv TOH-mö-tüm. | A shopping list: And a kilo of tomatoes. |  |
+| `e18bbadb19` | ekki kaupa fisk: hann er of dýr. | Eʰ-ki KÖY-pah fisk: hahn er ov deer. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `c87d4baa45` | takk! sjáumst í kvöld. | tahʰk! SYOW-ümst ee kvöld. | A shopping list: Thank you! See you this evening. |  |
+| `f78e90b601` | hæ! ég er á Akureyri núna. | high! yeh er ow AH-kü-ray-ri NOO-nah. | A message from Akureyri: Hi! I'm in Akureyri now. |  |
+| `ee8ff4f95c` | ég er hér í fyrsta sinn og það er mjög fallegt. | yeh er hyehr ee FIR-stah sin o thahdh er myög FAH-tlekht. | A message from Akureyri: This is my first time here, and it's very beautiful. |  |
+| `92915b688e` | í gær fór ég á safn. | ee gyighr fohr yeh ow sahpn. | A message from Akureyri: Yesterday I went to the museum. |  |
+| `18dcb90b20` | maturinn er mjög góður og hann er ódýr. | MAH-tü-rin er myög GOH-dhür o hahn er OH-deer. | A message from Akureyri: The food is very good, and it's cheap. |  |
+| `243c808a06` | það verður rigning á morgun, þess vegna verð ég á hótelinu. | thahdh VER-dhür RIG-neeng ow MOR-gün, thess VEG-nah verdh yeh ow HOH-teh-li-nü. | A message from Akureyri: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `f7cfbf48c1` | ég sakna þín! | yeh SAHʰK-nah theen! | A message from Akureyri: I miss you! |  |
+| `b50c36ce52` | hæ, elskan! hvernig hefurðu það í dag? | high, EL-skahn! KVER-tnig HEH-vür-dhü thahdh ee dahg? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `993078fb51` | mamma segir að þú sért með hita. | MAH-mah SAY-yir ahdh thoo syehrt medh HI-tah. | A message from Grandma: Your mum says you have a fever. |  |
+| `41bda13d08` | drekktu te og sofðu mikið. | DREʰK-tü teh o SOV-dhü MI-kidh. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `3924a6a1a4` | ekki fara í vinnuna á morgun. | Eʰ-ki FAH-rah ee VI-nü-nah ow MOR-gün. | A message from Grandma: Don't go to work tomorrow. |  |
+| `ac878bceb6` | ég bið fyrir þér. | yeh bidh FI-rir thyehr. | A message from Grandma: I'm praying for you. |  |
+| `a7c811f6a1` | láttu þér batna! Guð blessi þig! | LOWʰ-tü thyehr BAHʰT-nah! güdh BLEH-si thig! | A message from Grandma: Get well soon. God bless you! |  |
+| `a6c42f779e` | einn daginn fór Anna á markaðinn. | aytn DIGH-yin fohr AH-nah ow MAHR-kah-dhin. | The lost wallet: One day Anna went to the market. |  |
+| `1e81033eea` | allt í einu sagði hún: "hvar er veskið mitt?" | ahlt ee AY-nü SAHG-dhi hoon: "kvahr er VES-kidh miʰt?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `8b73be933d` | hún hafði miklar áhyggjur. | hoon HAHV-dhi MIʰ-klahr OW-hi-gyür. | The lost wallet: She was very worried. |  |
+| `c80f9c0818` | maður sagði: "er þetta veskið þitt?" | MAH-dhür SAHG-dhi: "er THEʰ-tah VES-kidh thiʰt?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `cd187298fa` | "já! takk!" sagði Anna. | "yow! tahʰk!" SAHG-dhi AH-nah. | The lost wallet: “Yes! Thank you!” said Anna. |  |
+| `fc79e0c7fa` | að lokum var hún glöð. "Guði sé lof!" | ahdh LO-küm vahr hoon glödh. "GÜ-dhi syeh lov!" | The lost wallet: In the end she was happy. “Thank God!” |  |
