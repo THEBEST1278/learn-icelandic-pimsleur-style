@@ -3048,4 +3048,4 @@ window.AUDIO = {
  "þýðir": "34712b7bcd"
 };
 // Every file the offline download fetches, both voices, in bytes.
-window.AUDIO_BYTES = 83796048;
+window.AUDIO_BYTES = 83794464;

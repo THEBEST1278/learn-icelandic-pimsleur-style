@@ -32,6 +32,7 @@ These are the phrases the author is least sure of:
 
 | Phrase id | Question |
 |---|---|
+| *BSÍ* | The guide says byeh-ess-EE, letter by letter: is that how people say it? |
 | the endings | Every case ending in the course. Which are wrong? |
 | the guide | It is made by rule. Which words would a learner get wrong? |
 | `how-are-you`, `all-good` | *Hvað segirðu gott?*, *Allt gott*: what you would really say and answer? |
